@@ -2,6 +2,12 @@
 
 Graduation project (Zewail City of Science and Technology): a full-stack medical AI system that detects pneumonia in chest X-rays, combining object detection, classification, explainability, and nature-inspired hyperparameter optimization.
 
+## Review the project
+
+This academic team project explores detecting and classifying pneumonia-related findings in chest X-rays. The Python repository contains the model code and the linked team repository contains the application. It is an academic prototype without clinical validation.
+
+Start with `src/dataset.py` and `src/preprocessing.py` for DICOM preparation, `src/train.py` for the training entry point, and `src/evaluation.py` for model-specific evaluation. The application entry point is `main.py`. Configure the data and weights paths for your machine and obtain the dataset and any checkpoint under their applicable terms. The source code and the presence of a metric function do not establish a measured result. Use experimental output and the split and checkpoint details to support any comparison you report.
+
 ## What it does
 
 - Integrates 6 deep learning models across two modes: detection (YOLO, Faster R-CNN, RetinaNet - bounding-box localization) and classification (ResNet50, DenseNet121, EfficientNet-B0 - probability scoring)
